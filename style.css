@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  border-bottom: 2px solid #E50914;
+}
+.logo {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  color: #E50914;
+}
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover, .active {
+  color: #E50914;
+}
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: url('images/hero-bg.jpg') center/cover no-repeat;
+}
+.hero h1 {
+  font-size: 48px;
+}
+.btn {
+  background: #E50914;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 20px;
+}
+.feature {
+  width: 30%;
+  text-align: center;
+}
+.feature img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.shop-gallery {
+  padding: 40px;
+  text-align:center;
+}
+.gallery-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.tattoo-card {
+  width: 250px;
+  background: #111;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px;
+}
+.tattoo-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+.tattoo-card button {
+  background: #E50914;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.artist-grid {
+    display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+
+}
+
+/* --- CART PAGE --- */
+.cart-page {
+  text-align: center;
+  padding: 40px;
+}
+
+.cart-list {
+  max-width: 700px;
+  margin: 20px auto;
+  text-align: left;
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  padding: 10px 0;
+}
+
+.cart-item img {
+  width: 80px;
+  border-radius: 5px;
+}
+
+.cart-summary {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.cart-actions {
+  margin-top: 20px;
+}
+
+.cart-actions button {
+  background: #E50914;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+}
+form input, form textarea, form button {
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+form button {
+  background-color: #E50914;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  border-top: 2px solid #E50914;
+}
+
